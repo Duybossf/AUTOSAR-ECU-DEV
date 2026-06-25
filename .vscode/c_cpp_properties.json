@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Duy Dang",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/Common",
+                "${workspaceFolder}/platform/include",
+                "${workspaceFolder}/platform/spl/inc",
+                "${workspaceFolder}/platform/bsp/cmsis",
+                "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/arm-none-eabi/include",
+                "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/lib/gcc/arm-none-eabi/10.3.1/include"
+            ],
+            "defines": [
+                "STM32F10X_MD",
+                "USE_STDPERIPH_DRIVER",
+                "HSE_VALUE=8000000"
+            ],
+            "macFrameworkPath": [],
+            "compilerPath": "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/bin/arm-none-eabi-gcc",
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "windows-gcc-arm"
+        }
+    ],
+    "version": 4
+}
